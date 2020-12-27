@@ -21,9 +21,3 @@ An dieser Stelle wäre die Webapp praktisch funktionstüchtig.
 Wenn wir nun Beispiel-Daten haben möchten, kann auch noch die Datei "insert_values.sql" eingelesen werden:
 `mysql -u user < "C:\Pfad\zu\den\Dateien\webshop\install\insert_values.sql"`
 In den Beispieldaten ist auch ein WebShop-Benutzer (Admin) mit den Logindaten Benutzername: a@a.a / PW: a
-
-| Test | Jop|
-|---|---|
-|Das| ist|
-|ein| Test|
-|fetig|
