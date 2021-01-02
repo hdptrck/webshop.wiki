@@ -12,7 +12,7 @@ Dies wurde beispielsweise an folgenden Fällen ermöglicht: Der Benutzer möchte
 Ähnliche Meldungen passieren an folgenden Orten:
 `register.php` -> `login.php` (Registrierung erfolgreich)
 
-`resetPassword.php` -> `[login.php](https://github.com/hdptrck/webshop/blob/main/webroot/login.php)` (Zurücksetzten des Passworts erfolgreich)
+`resetPassword.php` -> `login.php` (Zurücksetzten des Passworts erfolgreich)
 `logout.php` -> `login.php` (Ausloggen erfolgreich)
 `shoppingCart.php` -> `shop.php` (Bestellung abgeschickt)
 
