@@ -15,7 +15,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
 | *Handlung* |Aufruf der URL des Server. (Bei lokalen Installationen "localhost")|
 | *Eingabedaten* |keine|
-| *Erwartetes Ergebnis* |Es erscheint die logout.php|
+| *Erwartetes Ergebnis* |Es erscheint die login.php|
 
 
 | *ID* |B-03|
@@ -147,9 +147,9 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 
 | *ID* |B-19|
-| *Bezeichnung* |Aufruf der Seiten account.php, addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, detail.php, logout.php, privileges.php, privilegesHandler.php, shop.php, shoppingCart.php, shoppingCartHandler.php|
+| *Bezeichnung* |Unberechtigte Seiten können nicht geladen werden|
 | *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
-| *Handlung* |Es werden die genannten Seiten aufgerufen.|
+| *Handlung* |Es werden die Seiten account.php, addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, detail.php, logout.php, privileges.php, privilegesHandler.php, shop.php, shoppingCart.php und shoppingCartHandler.php aufgerufen.|
 | *Eingabedaten* |Keine|
 | *Erwartetes Ergebnis* |Man wird auf die Seite login.php weitergeleitet.|
 
@@ -165,14 +165,22 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-02|
-| *Bezeichnung* |Einloggen mit gültigem Passwort|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und abgewähltem Remember Me|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15|
-| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben|
+| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben und das Remember Me ist abgewählt|
 | *Eingabedaten* |Eintragen gültiger Anmeldedaten und anschliessend ein Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
 
 
 | *ID* |D-03|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und angewähltem Remember Me|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15|
+| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben und das Remember Me ist angewählt|
+| *Eingabedaten* |Eintragen gültiger Anmeldedaten und anschliessend ein Klick auf "ANMELDEN"|
+| *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
+
+
+| *ID* |D-04|
 | *Bezeichnung* |Testen des Passwortreset-Mailversand|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15 und konfigurierter Mailserver gemäss der Installationsanleitung|
 | *Handlung* |Im E-Mail-Feld wird eine gültige und eine einem Benutzer zugeordnete E-Mail eingetragen.|
@@ -180,58 +188,99 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Erwartetes Ergebnis* |Es wird eine Meldung gezeigt, dass eine Mail versandt wurde. Die Mail kommt an und enthält einen Link auf die resetPassword.php|
 
 
-| *ID* |D-04|
+| *ID* |D-05|
 | *Bezeichnung* |Testen des Passwortreset-Link|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-03|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
 | *Handlung* |Im erhaltenen Mail wird auf den Link geklickt|
 | *Eingabedaten* |Klick auf Link|
 | *Erwartetes Ergebnis* |Es wird die Seite resetPassword.php geladen auf der man sein Passwort zurücksetzen kann.|
 
 
-| *ID* |D-05|
+| *ID* |D-06|
 | *Bezeichnung* |Testen des abgelaufenen Passwortreset-Link|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Im erhaltenen Mail wird erst nach 20 Minuten auf den Link geklickt|
 | *Eingabedaten* |Klick auf Link|
 | *Erwartetes Ergebnis* |Es wird die Seite forgotPassword.php geladen und die Meldung angezeigt, dass der Link abgelaufen sei.|
 
 
-| *ID* |D-06|
+| *ID* |D-07|
 | *Bezeichnung* |Testen der Passwortreset-Funktion mit unvollständiger Eingabe|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Auf der aufgegangenen Seite werden keine Eingaben getätigt, jedoch dennoch auf "ZURÜCKSETZEN" geklickt|
 | *Eingabedaten* |Unvollständige Eingabe anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
 
 
-| *ID* |D-07|
+| *ID* |D-08|
 | *Bezeichnung* |Testen der Passwortreset-Funktion mit ungültigem Passwort|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben getätigt, jedoch entspricht das Passwort nicht den Richtlinien.|
 | *Eingabedaten* |Vollständige Eingabe, jedoch ungültiges Passwort. Anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Passwort nicht den Richtlinien entspricht.|
 
 
-| *ID* |D-08|
+| *ID* |D-09|
 | *Bezeichnung* |Testen der Passwortreset-Funktion mit falschem Wiederholungs-Passwort|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben getätigt, jedoch entspricht das Wiederholungs-Passwort nicht dem neuen Passwort.|
 | *Eingabedaten* |Vollständige Eingabe, jedoch falsches Wiederholungs-Passwort. Anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Wiederholdungs-Passwort falsch ist.|
 
 
-| *ID* |D-09|
+| *ID* |D-10|
 | *Bezeichnung* |Testen der Passwortreset-Funktion mit vollständigen korrekten Angaben|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben korrekt getätigt und anschliessend auf "ZURÜCKSETZEN" geklickt.|
 | *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Die Login-Seite wird geladen und es wird ein Hinweis angezeigt, dass das Zurücksetzen erfolgreich war.|
 
 
-| *ID* |D-10|
+| *ID* |D-11|
 | *Bezeichnung* |Einloggen mit neuem Passwort|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-09|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-10|
 | *Handlung* |Auf der Login-Seite werden die neuen Anmeldeinformationen (neues Passwort) eingegeben und anschliessend auf "ANMELDEN" geklickt.|
 | *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
+
+
+| *ID* |D-12|
+| *Bezeichnung* |Registration mit bekannter E-Mail-Adresse|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15|
+| *Handlung* |Auf der Seite register.php werden alle Daten korrekt ausgefüllt. Als E-Mail-Adresse wird eine E-Mail-Adresse verwendet die bereits einem Benutzer zugeordnet ist.|
+| *Eingabedaten* |Vollständige Eingabe (bekannte E-Mail-Adresse) und anschliessend ein Klick auf "ANMELDEN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass diese E-Mail-Adresse bereits verwendet wird.|
+
+
+| *ID* |D-13|
+| *Bezeichnung* |Angewähltes Remember Me funktioniert|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-03|
+| *Handlung* |Der Browser wird neu gestartet. Anschliessend wird die URL des Servers aufgerufen. (Bei lokalen Installationen "localhost")|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die Seite shop.php wird geladen|
+
+
+| *ID* |D-14|
+| *Bezeichnung* |Logout mit ehemaligem Remember Me funktioniert|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-13|
+| *Handlung* |Es wird sich ausgeloggt.|
+| *Eingabedaten* |Klick auf Logout|
+| *Erwartetes Ergebnis* |Die Seite login.php wird geladen|
+
+
+| *ID* |D-15|
+| *Bezeichnung* |Berechtigte Seiten können geladen werden|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
+| *Handlung* |Es wird versucht die Seiten account.php und shoppingCart.php zu laden|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die Seite shop.php wird geladen|
+* Testergebnisse
+
+
+| *ID* |D-16|
+| *Bezeichnung* |Unberechtigte Seiten können nicht geladen werden|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
+| *Handlung* |Es wird versucht die Seiten account.php, addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, detail.php, logout.php, privileges.php und privilegesHandler.php zu laden|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die Seite shop.php wird geladen|
 * Testergebnisse
