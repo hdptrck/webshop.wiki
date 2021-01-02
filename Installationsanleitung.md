@@ -22,6 +22,6 @@ Wenn wir nun Beispiel-Daten haben möchten, kann auch noch die Datei "insert_val
 `mysql -u user < "C:\Pfad\zu\den\Dateien\webshop\install\insert_values.sql"`
 In den Beispieldaten sind auch drei WebShop-Benutzer (mit unterschiedlichen Rollen) mit den Logindaten a@a.a / Password: a, b@b.b / b, c@c.c / c vorhanden.
 
-##Schritt 4: Mailversand
+## Schritt 4: Mailversand
 Für die Passwort-Reset-Funktion wird ein Mailserver benötigt. Die Domain sowie die Mailadresse (von der Mails versendet werden) sind in der Datei /webroot/forgotPassword.php auf den Zeilen 84 und 87 zu finden. Das Password ist in einer Datei gespeichert, die NICHT im Github-Repo zu finden ist. Das Password wird auf der Zeile 90 angegeben.
 Wird dies nicht angepasst, so funktioniert der Mailversand nicht.
