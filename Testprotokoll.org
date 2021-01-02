@@ -9,6 +9,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Eingabedaten* |keine|
 | *Erwartetes Ergebnis* |Alle Seiten sind erreichbar und zeigen ihren Inhalt an.|
 
+
 | *ID* |B-02|
 | *Bezeichnung* |Test von index.php|
 | *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
