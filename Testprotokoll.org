@@ -20,7 +20,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-03|
 | *Bezeichnung* |Keine Eingabe von Anmeldeinformationen auf der login.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite login.php werden keine Anmeldeinformationen eingetragen, dennoch wird auf "ANMELDEN" geklickt|
 | *Eingabedaten* |Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass die E-Mail-Adresse benötigt wird.|
@@ -28,7 +28,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-04|
 | *Bezeichnung* |Eingabe von ungültiger E-Mail-Adresse auf der login.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite login.php wird im E-Mail-Feld eine ungültige E-Mail-Adresse (kein @-Zeichen) eingetragen und anschliessend auf "ANMELDEN" geklickt.|
 | *Eingabedaten* |Ungültige E-Mail-Adresse (ohne @-Zeichen) im E-Mail-Feld anschliessend ein Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine gültige E-Mail-Adresse benötigt wird.|
@@ -36,7 +36,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-05|
 | *Bezeichnung* |Eingabe von gültiger E-Mail-Adresse ohne Passwort im Loginfenster auf der login.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite login.php wird eine gültige E-Mail-Adresse, aber kein Passwort eingetragen. Anschliessend wird auf "ANMELDEN" geklickt.|
 | *Eingabedaten* |Beliebige gültige E-Mail-Adresse im E-Mail-Feld anschliessend ein Klick auf "ANMELDEN".|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine Passwort benötigt wird.|
@@ -44,7 +44,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-06|
 | *Bezeichnung* |Eingabe von erfundenen Anmeldeinformationen auf der login.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite login.php werden erfundene Anmeldeinformationen eingetragen.|
 | *Eingabedaten* |Beliebige E-Mail-Adresse und ein erfundenes Passwort in den dafür vorgesehenen Feldern. Anschliessend ein Klick auf "ANMELDEN".|
 | *Erwartetes Ergebnis* |Es erscheint eine Meldung, dass die E-Mail-Adresse oder das Passwort falsch sei.|
@@ -52,7 +52,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-07|
 | *Bezeichnung* |Test der Links auf der login.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der login.php wird auf die Bezeichunung "Passwort vergessen?" und auf den Button "REGISTRIEREN" geklickt|
 | *Eingabedaten* |Klick auf "Passwort vergessen?" resp. "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Nach einem Klick auf "Passwort vergessen?" erscheint die Seite forgotPassword.php, nach einem Klick auf "REGISTRIEREN" erscheint die Seite "register.php"|
@@ -60,7 +60,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-08|
 | *Bezeichnung* |Keine Eingabe einer E-Mail-Adresse auf der forgotPassword.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite forgotPassword.php wird keine E-Mail-Adresse eingegeben|
 | *Eingabedaten* |Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass die E-Mail-Adresse benötigt wird.|
@@ -68,7 +68,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-09|
 | *Bezeichnung* |Eingabe von ungültiger E-Mail-Adresse auf der forgotPassword.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite forgotPassword.php wird im E-Mail-Feld eine ungültige E-Mail-Adresse (kein @-Zeichen) eingetragen und anschliessend auf "ZURÜCKSETZEN" geklickt.|
 | *Eingabedaten* |Ungültige E-Mail-Adresse (ohne @-Zeichen) im E-Mail-Feld anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine gültige E-Mail-Adresse benötigt wird.|
@@ -76,7 +76,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-10|
 | *Bezeichnung* |Eingabe von erfundener E-Mail-Adresse auf der forgotPassword.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der forgotPassword.php wird eine beliebige E-Mail-Adresse angegeben|
 | *Eingabedaten* |Eingabe einer beliebigen E-Mail-Adresse im Feld "E-Mail" und anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Es erscheint eine Meldung, dass der Vorgang erfolgreich war.|
@@ -84,7 +84,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-11|
 | *Bezeichnung* |Unvollständige Eingabe von Daten auf der register.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite register.php werden unvollständige Daten eingetragen, dennoch wird auf "REGISTRIEREN" geklickt|
 | *Eingabedaten* |Klick auf "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
@@ -92,7 +92,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-12|
 | *Bezeichnung* |Eingabe von ungültiger E-Mail-Adresse auf der register.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite register.php wird im E-Mail-Feld eine ungültige E-Mail-Adresse (kein @-Zeichen) eingetragen und anschliessend auf "REGISTRIEREN" geklickt.|
 | *Eingabedaten* |Ungültige E-Mail-Adresse (ohne @-Zeichen) im E-Mail-Feld anschliessend ein Klick auf "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine gültige E-Mail-Adresse benötigt wird.|
@@ -100,7 +100,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-13|
 | *Bezeichnung* |Eingabe von unzulässigen Passwort auf der register.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite register.php werden alle Daten vollständig eingetragen. Im Passwort-Feld wird ein Passwort eingetragen, welches nicht den Richtlinien entspricht. Anschliessend wird auf "REGISTRIEREN" geklickt.|
 | *Eingabedaten* |Daten in allen Feldern. Unzulässiges Passwort im entsprechenden Feld. Anschliessend Klick auf "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Passwort nicht den Richtlinien entspricht.|
@@ -108,7 +108,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-14|
 | *Bezeichnung* |Eingabe von falschem Wiederholungs-Passwort auf der register.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite register.php werden alle Daten vollständig und korrekt eingetragen. Im Passwort-Wiederholen-Feld wird ein Passwort eingetragen, welches nicht dem gewählten Passwort entspricht. Anschliessend wird auf "REGISTRIEREN" geklickt.|
 | *Eingabedaten* |Daten in allen Feldern. Falsches Passwort im Passwort-Wiederholen-Feld. Anschliessend Klick auf "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass die Passwörter nicht übereinstimmen.|
@@ -116,7 +116,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-15|
 | *Bezeichnung* |Eingabe von korrekten Daten auf der register.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite register.php werden alle Daten vollständig und korrekt eingetragen. Anschliessend wird auf "REGISTRIEREN" geklickt.|
 | *Eingabedaten* |Daten in allen Feldern. Anschliessend Klick auf "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Man wird auf die Login-Seite weitergeleitet, welche eine Nachricht ausgibt, dass der Vorgang erfolgreich war.|
@@ -124,7 +124,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 
 | *ID* |B-16|
 | *Bezeichnung* |Test der Links auf der register.php|
-| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der register.php wird auf den Button "ANMELDEN" geklickt|
 | *Eingabedaten* |Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Nach einem Klick auf "ANMELDEN" erscheint die Seite login.php|
@@ -156,10 +156,82 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 ** Benutzer Testfälle
 Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Default-Berechtigungen benötigt wird.
 
-| *ID* |D-01| TODO
-| *Bezeichnung* |Aufruf der Seite resetPassword.php mit ungültigem Parameter-Wert "token"|
-| *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
-| *Handlung* |Es wird die Seite resetPassword.php mit ungültigem Parameter-Werten "token" (bspw. /resetPassword.php?token=123) aufgerufen|
-| *Eingabedaten* |Keine|
-| *Erwartetes Ergebnis* |Man wird auf die Seite forgotPassword.php weitergeleitet und es wird eine Nachricht angezeigt, dass dieser Link ungültig sei.|
+| *ID* |D-01|
+| *Bezeichnung* |Einloggen mit falschem Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15|
+| *Handlung* |Auf der Login-Seite wird eine bekannte E-Mail-Adresse, jedoch ein ungültiges Passwort eingegeben|
+| *Eingabedaten* |Eintragen einer bekannten E-Mail-Adresse und eines ungültigen Passworts. Anschliessend ein Klick auf "ANMELDEN"|
+| *Erwartetes Ergebnis* |Es erscheint eine Meldung, dass die E-Mail-Adresse oder das Passwort falsch sei.|
+
+
+| *ID* |D-02|
+| *Bezeichnung* |Einloggen mit gültigem Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15|
+| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben|
+| *Eingabedaten* |Eintragen gültiger Anmeldedaten und anschliessend ein Klick auf "ANMELDEN"|
+| *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
+
+
+| *ID* |D-03|
+| *Bezeichnung* |Testen des Passwortreset-Mailversand|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15 und konfigurierter Mailserver gemäss der Installationsanleitung|
+| *Handlung* |Im E-Mail-Feld wird eine gültige und eine einem Benutzer zugeordnete E-Mail eingetragen.|
+| *Eingabedaten* |Eintragen einer bekannten E-Mail-Adresse und anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Erwartetes Ergebnis* |Es wird eine Meldung gezeigt, dass eine Mail versandt wurde. Die Mail kommt an und enthält einen Link auf die resetPassword.php|
+
+
+| *ID* |D-04|
+| *Bezeichnung* |Testen des Passwortreset-Link|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-03|
+| *Handlung* |Im erhaltenen Mail wird auf den Link geklickt|
+| *Eingabedaten* |Klick auf Link|
+| *Erwartetes Ergebnis* |Es wird die Seite resetPassword.php geladen auf der man sein Passwort zurücksetzen kann.|
+
+
+| *ID* |D-05|
+| *Bezeichnung* |Testen des abgelaufenen Passwortreset-Link|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Handlung* |Im erhaltenen Mail wird erst nach 20 Minuten auf den Link geklickt|
+| *Eingabedaten* |Klick auf Link|
+| *Erwartetes Ergebnis* |Es wird die Seite forgotPassword.php geladen und die Meldung angezeigt, dass der Link abgelaufen sei.|
+
+
+| *ID* |D-06|
+| *Bezeichnung* |Testen der Passwortreset-Funktion mit unvollständiger Eingabe|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Handlung* |Auf der aufgegangenen Seite werden keine Eingaben getätigt, jedoch dennoch auf "ZURÜCKSETZEN" geklickt|
+| *Eingabedaten* |Unvollständige Eingabe anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
+
+
+| *ID* |D-07|
+| *Bezeichnung* |Testen der Passwortreset-Funktion mit ungültigem Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben getätigt, jedoch entspricht das Passwort nicht den Richtlinien.|
+| *Eingabedaten* |Vollständige Eingabe, jedoch ungültiges Passwort. Anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Passwort nicht den Richtlinien entspricht.|
+
+
+| *ID* |D-08|
+| *Bezeichnung* |Testen der Passwortreset-Funktion mit falschem Wiederholungs-Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben getätigt, jedoch entspricht das Wiederholungs-Passwort nicht dem neuen Passwort.|
+| *Eingabedaten* |Vollständige Eingabe, jedoch falsches Wiederholungs-Passwort. Anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Wiederholdungs-Passwort falsch ist.|
+
+
+| *ID* |D-09|
+| *Bezeichnung* |Testen der Passwortreset-Funktion mit vollständigen korrekten Angaben|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
+| *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben korrekt getätigt und anschliessend auf "ZURÜCKSETZEN" geklickt.|
+| *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Erwartetes Ergebnis* |Die Login-Seite wird geladen und es wird ein Hinweis angezeigt, dass das Zurücksetzen erfolgreich war.|
+
+
+| *ID* |D-10|
+| *Bezeichnung* |Einloggen mit neuem Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-09|
+| *Handlung* |Auf der Login-Seite werden die neuen Anmeldeinformationen (neues Passwort) eingegeben und anschliessend auf "ANMELDEN" geklickt.|
+| *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
 * Testergebnisse
