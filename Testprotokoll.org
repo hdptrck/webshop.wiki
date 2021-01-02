@@ -181,7 +181,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-04|
-| *Bezeichnung* |Testen des Passwortreset-Mailversand|
+| *Bezeichnung* |Testen des Passwort-Reset-Mailversand|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15 und konfigurierter Mailserver gemäss der Installationsanleitung|
 | *Handlung* |Im E-Mail-Feld wird eine gültige und eine einem Benutzer zugeordnete E-Mail eingetragen.|
 | *Eingabedaten* |Eintragen einer bekannten E-Mail-Adresse und anschliessend ein Klick auf "ZURÜCKSETZEN"|
@@ -189,7 +189,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-05|
-| *Bezeichnung* |Testen des Passwortreset-Link|
+| *Bezeichnung* |Testen des Passwort-Reset-Link|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-04|
 | *Handlung* |Im erhaltenen Mail wird auf den Link geklickt|
 | *Eingabedaten* |Klick auf Link|
@@ -197,7 +197,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-06|
-| *Bezeichnung* |Testen des abgelaufenen Passwortreset-Link|
+| *Bezeichnung* |Testen des abgelaufenen Passwort-Reset-Link|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Im erhaltenen Mail wird erst nach 20 Minuten auf den Link geklickt|
 | *Eingabedaten* |Klick auf Link|
@@ -205,15 +205,15 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-07|
-| *Bezeichnung* |Testen der Passwortreset-Funktion mit unvollständiger Eingabe|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit unvollständiger Eingabe|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
-| *Handlung* |Auf der aufgegangenen Seite werden keine Eingaben getätigt, jedoch dennoch auf "ZURÜCKSETZEN" geklickt|
+| *Handlung* |Auf der aufgegangenen Seite werden nicht alle Eingaben getätigt, jedoch dennoch auf "ZURÜCKSETZEN" geklickt|
 | *Eingabedaten* |Unvollständige Eingabe anschliessend ein Klick auf "ZURÜCKSETZEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
 
 
 | *ID* |D-08|
-| *Bezeichnung* |Testen der Passwortreset-Funktion mit ungültigem Passwort|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit ungültigem Passwort|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben getätigt, jedoch entspricht das Passwort nicht den Richtlinien.|
 | *Eingabedaten* |Vollständige Eingabe, jedoch ungültiges Passwort. Anschliessend ein Klick auf "ZURÜCKSETZEN"|
@@ -221,7 +221,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-09|
-| *Bezeichnung* |Testen der Passwortreset-Funktion mit falschem Wiederholungs-Passwort|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit falschem Wiederholungs-Passwort|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben getätigt, jedoch entspricht das Wiederholungs-Passwort nicht dem neuen Passwort.|
 | *Eingabedaten* |Vollständige Eingabe, jedoch falsches Wiederholungs-Passwort. Anschliessend ein Klick auf "ZURÜCKSETZEN"|
@@ -229,7 +229,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-10|
-| *Bezeichnung* |Testen der Passwortreset-Funktion mit vollständigen korrekten Angaben|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit vollständigen korrekten Angaben|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-05|
 | *Handlung* |Auf der aufgegangenen Seite werden alle Eingaben korrekt getätigt und anschliessend auf "ZURÜCKSETZEN" geklickt.|
 | *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ZURÜCKSETZEN"|
@@ -237,10 +237,10 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-11|
-| *Bezeichnung* |Einloggen mit neuem Passwort|
+| *Bezeichnung* |Einloggen mit zurückgesetzten Passwort|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-10|
 | *Handlung* |Auf der Login-Seite werden die neuen Anmeldeinformationen (neues Passwort) eingegeben und anschliessend auf "ANMELDEN" geklickt.|
-| *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
 
 
@@ -273,8 +273,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
 | *Handlung* |Es wird versucht die Seiten account.php und shoppingCart.php zu laden|
 | *Eingabedaten* |Keine|
-| *Erwartetes Ergebnis* |Die Seite shop.php wird geladen|
-* Testergebnisse
+| *Erwartetes Ergebnis* |Die angeforderten Seiten werden geladen|
 
 
 | *ID* |D-16|
@@ -283,4 +282,53 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Handlung* |Es wird versucht die Seiten account.php, addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, detail.php, logout.php, privileges.php und privilegesHandler.php zu laden|
 | *Eingabedaten* |Keine|
 | *Erwartetes Ergebnis* |Die Seite shop.php wird geladen|
+
+
+| *ID* |D-17|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit unvollständiger Eingabe|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-15|
+| *Handlung* |Auf der Seite account.php werden nicht alle Eingaben getätigt, jedoch dennoch auf "PASSWORT ÄNDERN" geklickt|
+| *Eingabedaten* |Unvollständige Eingabe anschliessend ein Klick auf "PASSWORT ÄNDERN"|
+| *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
+
+
+| *ID* |D-17|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit ungültigem alten Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-15|
+| *Handlung* |Auf der Seite account.php werden nicht alle Eingaben vollständig getätigt. Das alte Passwort wird jedoch falsch angegeben|
+| *Eingabedaten* |Komplette Eingabe mit falschem alten Passwort. Anschliessend ein Klick auf "PASSWORT ÄNDERN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das alte Passwort falsch sei.|
+
+
+| *ID* |D-18|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit ungültigem neuen Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-15|
+| *Handlung* |Auf der Seite account.php werden alle Eingaben getätigt, jedoch entspricht das neue Passwort nicht den Richtlinien.|
+| *Eingabedaten* |Vollständige Eingabe, jedoch ungültiges neues Passwort. Anschliessend ein Klick auf "PASSWORT ÄNDERN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das neue Passwort nicht den Richtlinien entspricht.|
+
+
+| *ID* |D-19|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit falschem Wiederholungs-Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-15|
+| *Handlung* |Auf der Seite account.php werden alle Eingaben getätigt, jedoch entspricht das Wiederholungs-Passwort nicht dem neuen Passwort.|
+| *Eingabedaten* |Vollständige Eingabe, jedoch falsches Wiederholungs-Passwort. Anschliessend ein Klick auf "PASSWORT ÄNDERN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Wiederholdungs-Passwort falsch ist.|
+
+
+| *ID* |D-20|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit vollständigen korrekten Angaben|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-15|
+| *Handlung* |Auf der Seite account.php werden alle Eingaben korrekt getätigt und anschliessend auf "PASSWORT ÄNDERN" geklickt.|
+| *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ZURÜCKSETZEN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Passwort erfolgreich geändert wurde.|
+
+
+| *ID* |D-21|
+| *Bezeichnung* |Einloggen mit geändertem Passwort|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-20|
+| *Handlung* |Auf der Login-Seite werden die neuen Anmeldeinformationen (neues Passwort) eingegeben und anschliessend auf "ANMELDEN" geklickt.|
+| *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ANMELDEN"|
+| *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
+
 * Testergebnisse
