@@ -3,10 +3,10 @@
 Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt wird.
 
 | *ID* |B-01|
-| *Bezeichnung**||
-| *Vorbedingungen**||
-| *Handlung**||
-| *Eingabedaten**||
-| *Erwartetes Ergebnis**||
+| *Bezeichnung* ||
+| *Vorbedingungen* ||
+| *Handlung* ||
+| *Eingabedaten* ||
+| *Erwartetes Ergebnis* ||
 
 * Testergebnisse
