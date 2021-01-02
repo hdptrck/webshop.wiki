@@ -114,7 +114,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass die Passwörter nicht übereinstimmen.|
 
 
-| *ID* |B-14|
+| *ID* |B-15|
 | *Bezeichnung* |Eingabe von korrekten Daten auf der register.php|
 | *Vorbedingungen* |Abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite register.php werden alle Daten vollständig und korrekt eingetragen. Anschliessend wird auf "REGISTRIEREN" geklickt.|
@@ -122,7 +122,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Erwartetes Ergebnis* |Man wird auf die Login-Seite weitergeleitet, welche eine Nachricht ausgibt, dass der Vorgang erfolgreich war.|
 
 
-| *ID* |B-15|
+| *ID* |B-16|
 | *Bezeichnung* |Test der Links auf der register.php|
 | *Vorbedingungen* |Abgeschlossener Test B-01|
 | *Handlung* |Auf der register.php wird auf den Button "ANMELDEN" geklickt|
@@ -130,7 +130,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Erwartetes Ergebnis* |Nach einem Klick auf "ANMELDEN" erscheint die Seite login.php|
 
 
-| *ID* |B-16|
+| *ID* |B-17|
 | *Bezeichnung* |Aufruf der Seite resetPassword.php ohne Parameter "token"|
 | *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
 | *Handlung* |Es wird die Seite resetPassword.php ohne den Parameter "token" aufgerufen|
@@ -138,7 +138,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Erwartetes Ergebnis* |Man wird auf die Seite forgotPassword.php weitergeleitet|
 
 
-| *ID* |B-17|
+| *ID* |B-18|
 | *Bezeichnung* |Aufruf der Seite resetPassword.php mit ungültigem Parameter-Wert "token"|
 | *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
 | *Handlung* |Es wird die Seite resetPassword.php mit ungültigem Parameter-Werten "token" (bspw. /resetPassword.php?token=123) aufgerufen|
@@ -146,7 +146,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Erwartetes Ergebnis* |Man wird auf die Seite forgotPassword.php weitergeleitet und es wird eine Nachricht angezeigt, dass dieser Link ungültig sei.|
 
 
-| *ID* |B-18|
+| *ID* |B-19|
 | *Bezeichnung* |Aufruf der Seiten account.php, addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, detail.php, logout.php, privileges.php, privilegesHandler.php, shop.php, shoppingCart.php, shoppingCartHandler.php|
 | *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
 | *Handlung* |Es werden die genannten Seiten aufgerufen.|
