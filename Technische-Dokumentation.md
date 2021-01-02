@@ -5,9 +5,9 @@ Die Überschriften bestehen aus einer Zahl und einem Buchstaben. Die Zahl gib de
 
 ## Kompetenzpunkte
 ### 1B
-Wird hier beschrieben.
+Die Kriterien aus dem Projektantrag wurden vollständig umgesetzt.
 ### 1C
-TODO
+Wo es notwendig ist wird der Benutzer über Prozesse, welche im Hintergrund ablaufen informiert. An gewissen Stellen ist dies nicht notwendig, es wurde beispielsweise in der Seite register.php nach erfolgreicher Registrierung weggelassen, der Benutzer wird zum Login weitergeleitet. Anders sieht es aus, wenn beispielsweise die Berechtigung eines Benutzers geändert wurde. Dort wird der Benutzer über eine erfolgreiche Durchführung oder ein Fehlschlagen der Aktion informiert.
 ### 2B
 Umfangreiche Benutzereingaben finden beispielsweise auf folgenden Seiten statt: register.php, login.php, addProduct.php oder shoppingCart.php.
 An all diesen Orten wird die Eingabe sowohl clientseitig als auch serverseitig validiert.
@@ -25,10 +25,10 @@ Bei allen Benutzereingaben kommt grundsätzlich die PHP-Funktion htmlspecialchar
 Die Registrierung erfolgt im register.php. Erfasst wird dabei der Vor- und Nachname, die E-Mail (welche gleichzeitig der Benutzername ist) sowie ein selbstgewähltes Passwort.
 Der Login erfolgt anschliessend im login.php.
 ### 4C
-TODO
+Das Erfassen, Ändern und Löschen zusätzlicher Daten wird mit der Seite addProduct.php und detail.php komplett abgedeckt. In addProduct.php können Produkte hinzugefügt und geändert werden, in detail.php ist es möglich ein Produkt zu löschen. Zu erwähnen ist, dass auch an anderen Stellen genannte Aktionen mit anderen Elementen möglich sind. Die Produkte werden nicht effektiv in der Datenbank gelöscht, da sie potentiell noch in erstellten Bestellungen vorhanden sind und somit immer noch eine Existenzberechtigung haben. Sie werden lediglich durch einen "Soft-Delete" deaktiviert.
 ### 5A
 Jeglicher HTML-Code wurde mit dem [Validator von W3C](https://validator.w3.org/) validiert. Da für das gesamte CSS Bootstrap verwendet wurde, kam kein CSS-Validator zum Einsatz.
 ### 5B
 Für das gesamte Projekt wurde GitHub Project in diesem Repo verwendet.
 ### 5C
-TODO oder weglassen?
+Der Code wurde, wo notwendig kommentiert. Die Skripte wurden in geeigneten Verzeichnissen abgespeichert und gruppiert. Innerhalb einer Datei wurde darauf geachtet, dass die angewandten Programmiersprachen immer an derselben Stelle aufzufinden sind (Reihenfolge: PHP, HTML, Javascript). Für die Formatierung des Codes wurde für HTML der vorinstallierte Formatter in Visual Studio Code verwendet, für PHP die Erweiterung PHP Intelephense verwendet.
