@@ -33,7 +33,7 @@ Bei allen Benutzereingaben kommt grundsätzlich die PHP-Funktion htmlspecialchar
 Die Registrierung erfolgt im `register.php`. Erfasst wird dabei der Vor- und Nachname, die E-Mail (welche gleichzeitig der Benutzername ist) sowie ein selbstgewähltes Passwort.
 Der Login erfolgt anschliessend im `login.php`.
 ### 4C
-Das Erfassen, Ändern und Löschen zusätzlicher Daten wird mit der Seite addProduct.php und detail.php komplett abgedeckt. In addProduct.php können Produkte hinzugefügt und geändert werden, in detail.php ist es möglich ein Produkt zu löschen. Zu erwähnen ist, dass auch an anderen Stellen genannte Aktionen mit anderen Elementen möglich sind. Die Produkte werden nicht effektiv in der Datenbank gelöscht, da sie potentiell noch in erstellten Bestellungen vorhanden sind und somit immer noch eine Existenzberechtigung haben. Sie werden lediglich durch einen "Soft-Delete" deaktiviert.
+Das Erfassen, Ändern und Löschen zusätzlicher Daten wird mit der Seite `addProduct.php` und `detail.php` komplett abgedeckt. In `addProduct.php` können Produkte hinzugefügt und geändert werden, in `detail.php` ist es möglich ein Produkt zu löschen. Zu erwähnen ist, dass auch an anderen Stellen genannte Aktionen mit anderen Elementen möglich sind. Die Produkte werden nicht effektiv in der Datenbank gelöscht, da sie potentiell noch in erstellten Bestellungen vorhanden sind und somit immer noch eine Existenzberechtigung haben. Sie werden lediglich durch einen "Soft-Delete" deaktiviert.
 ### 5A
 Jeglicher HTML-Code wurde mit dem [Validator von W3C](https://validator.w3.org/) validiert. Für fast das gesamte CSS kam Bootstrap zum Einsatz. Der restliche CSS-Code wurde mit dem [Unicorn-Validator von W3C validiert](https://validator.w3.org/unicorn/).
 ### 5B
