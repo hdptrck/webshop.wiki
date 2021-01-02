@@ -3,10 +3,51 @@
 Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt wird.
 
 | *ID* |B-01|
-| *Bezeichnung* ||
-| *Vorbedingungen* ||
-| *Handlung* ||
-| *Eingabedaten* ||
-| *Erwartetes Ergebnis* ||
+| *Bezeichnung* |Test der Installation|
+| *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
+| *Handlung* |Aufruf der Seiten /login.php, /register.php, /forgotPassword.php|
+| *Eingabedaten* |keine|
+| *Erwartetes Ergebnis* |Alle Seiten sind erreichbar und zeigen ihren Inhalt an.|
 
+| *ID* |B-02|
+| *Bezeichnung* |Test von index.php|
+| *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
+| *Handlung* |Aufruf der URL des Server. (Bei lokalen Installationen "localhost")|
+| *Eingabedaten* |keine|
+| *Erwartetes Ergebnis* |Es erscheint die logout.php|
+
+| *ID* |B-03|
+| *Bezeichnung* |Keine Eingabe von Anmeldeinformationen|
+| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Handlung* |Auf der Seite login.php werden keine Anmeldeinformationen eingetragen, dennoch wird auf "Anmelden" geklickt|
+| *Eingabedaten* |Klick auf "Anmelden"|
+| *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass die E-Mail-Adresse benötigt wird|
+
+| *ID* |B-04|
+| *Bezeichnung* |Eingabe von ungültiger E-Mail-Adresse|
+| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Handlung* |Auf der Seite login.php wird im E-Mail-Feld eine ungültige E-Mail-Adresse (kein @-Zeichen) eingetragen und anschliessend auf "Anmelden" geklickt.|
+| *Eingabedaten* |Ungültige E-Mail-Adresse (ohne @-Zeichen) im E-Mail-Feld anschliessend ein Klick auf "Anmelden"|
+| *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine gültige E-Mail-Adresse benötigt wird|
+
+| *ID* |B-05|
+| *Bezeichnung* |Eingabe von gültiger E-Mail-Adresse ohne Passwort im Loginfenster|
+| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Handlung* |Auf der Seite login.php wird eine gültige E-Mail-Adresse, aber kein Passwort eingetragen. Anschliessend wird auf "Anmelden" geklickt.|
+| *Eingabedaten* |Beliebige gültige E-Mail-Adresse im E-Mail-Feld anschliessend ein Klick auf "Anmelden".|
+| *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine Passwort benötigt wird|
+
+| *ID* |B-06|
+| *Bezeichnung* |Eingabe von erfundenen Anmeldeinformationen|
+| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Handlung* |Auf der Seite login.php werden erfundene Anmeldeinformationen eingetragen.|
+| *Eingabedaten* |Beliebige E-Mail-Adresse und ein erfundenes Passwort in den dafür vorgesehenen Feldern. Anschliessend ein Klick auf "Anmelden".|
+| *Erwartetes Ergebnis* |Es erscheint eine Meldung, dass die E-Mail-Adresse oder das Passwort falsch sei.|
+
+| *ID* |B-07|
+| *Bezeichnung* |Test der Links auf der login.php|
+| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Handlung* |Auf der login.php wird auf die Bezeichunung "Passwort vergessen?" und auf den Button "REGISTRIEREN" geklickt|
+| *Eingabedaten* |Klick auf "Passwort vergessen?" resp. "REGISTRIEREN"|
+| *Erwartetes Ergebnis* |Nach einem Klick auf "Passwort vergessen?" erscheint die Seite forgotPasswort.php, nach einem Klick auf "REGISTRIEREN" erscheint die Seite "register.php"|
 * Testergebnisse
