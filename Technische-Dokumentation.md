@@ -15,7 +15,7 @@ Dies wurde beispielsweise an folgenden Fällen ermöglicht: Der Benutzer möchte
 `logout.php` -> `login.php` (Ausloggen erfolgreich), 
 `shoppingCart.php` -> `shop.php` (Bestellung abgeschickt)
 
-Wo sinnvoll werden dem Benutzer auf der Seite Informationen ausgegeben. Dies ist beispielsweise bei `privileges.php` (Wenn die Berechtigungen eines Benutzers geändert wurden) oder bei `detail.php` (wenn ein Produkt zum Warenkorb hinzugefügt wurde) der Fall.
+Wo sinnvoll werden dem Benutzer auf der Seite Informationen ausgegeben. Dies ist beispielsweise bei `privileges.php` (wenn die Berechtigungen eines Benutzers geändert wurden) oder bei `detail.php` (wenn ein Produkt zum Warenkorb hinzugefügt wurde) der Fall.
 ### 2B
 Umfangreiche Benutzereingaben finden beispielsweise auf folgenden Seiten statt: `register.php`, `login.php`, `addProduct.php` oder `shoppingCart.php`.
 An all diesen Orten wird die Eingabe sowohl clientseitig als auch serverseitig validiert.
