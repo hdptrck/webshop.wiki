@@ -17,6 +17,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Eingabedaten* |keine|
 | *Erwartetes Ergebnis* |Es erscheint die logout.php|
 
+
 | *ID* |B-03|
 | *Bezeichnung* |Keine Eingabe von Anmeldeinformationen|
 | *Vorbedingungen* |Abgeschlossener Test B-01|
@@ -31,6 +32,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Eingabedaten* |Ungültige E-Mail-Adresse (ohne @-Zeichen) im E-Mail-Feld anschliessend ein Klick auf "Anmelden"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine gültige E-Mail-Adresse benötigt wird|
 
+
 | *ID* |B-05|
 | *Bezeichnung* |Eingabe von gültiger E-Mail-Adresse ohne Passwort im Loginfenster|
 | *Vorbedingungen* |Abgeschlossener Test B-01|
@@ -38,12 +40,14 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Eingabedaten* |Beliebige gültige E-Mail-Adresse im E-Mail-Feld anschliessend ein Klick auf "Anmelden".|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird ein Hinweis angezeigt, dass eine Passwort benötigt wird|
 
+
 | *ID* |B-06|
 | *Bezeichnung* |Eingabe von erfundenen Anmeldeinformationen|
 | *Vorbedingungen* |Abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite login.php werden erfundene Anmeldeinformationen eingetragen.|
 | *Eingabedaten* |Beliebige E-Mail-Adresse und ein erfundenes Passwort in den dafür vorgesehenen Feldern. Anschliessend ein Klick auf "Anmelden".|
 | *Erwartetes Ergebnis* |Es erscheint eine Meldung, dass die E-Mail-Adresse oder das Passwort falsch sei.|
+
 
 | *ID* |B-07|
 | *Bezeichnung* |Test der Links auf der login.php|
