@@ -112,4 +112,54 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Handlung* |Auf der Seite register.php werden alle Daten vollständig und korrekt eingetragen. Im Passwort-Wiederholen-Feld wird ein Passwort eingetragen, welches nicht dem gewählten Passwort entspricht. Anschliessend wird auf "REGISTRIEREN" geklickt.|
 | *Eingabedaten* |Daten in allen Feldern. Falsches Passwort im Passwort-Wiederholen-Feld. Anschliessend Klick auf "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass die Passwörter nicht übereinstimmen.|
+
+
+| *ID* |B-14|
+| *Bezeichnung* |Eingabe von korrekten Daten auf der register.php|
+| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Handlung* |Auf der Seite register.php werden alle Daten vollständig und korrekt eingetragen. Anschliessend wird auf "REGISTRIEREN" geklickt.|
+| *Eingabedaten* |Daten in allen Feldern. Anschliessend Klick auf "REGISTRIEREN"|
+| *Erwartetes Ergebnis* |Man wird auf die Login-Seite weitergeleitet, welche eine Nachricht ausgibt, dass der Vorgang erfolgreich war.|
+
+
+| *ID* |B-15|
+| *Bezeichnung* |Test der Links auf der register.php|
+| *Vorbedingungen* |Abgeschlossener Test B-01|
+| *Handlung* |Auf der register.php wird auf den Button "ANMELDEN" geklickt|
+| *Eingabedaten* |Klick auf "ANMELDEN"|
+| *Erwartetes Ergebnis* |Nach einem Klick auf "ANMELDEN" erscheint die Seite login.php|
+
+
+| *ID* |B-16|
+| *Bezeichnung* |Aufruf der Seite resetPassword.php ohne Parameter "token"|
+| *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
+| *Handlung* |Es wird die Seite resetPassword.php ohne den Parameter "token" aufgerufen|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Man wird auf die Seite forgotPassword.php weitergeleitet|
+
+
+| *ID* |B-17|
+| *Bezeichnung* |Aufruf der Seite resetPassword.php mit ungültigem Parameter-Wert "token"|
+| *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
+| *Handlung* |Es wird die Seite resetPassword.php mit ungültigem Parameter-Werten "token" (bspw. /resetPassword.php?token=123) aufgerufen|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Man wird auf die Seite forgotPassword.php weitergeleitet und es wird eine Nachricht angezeigt, dass dieser Link ungültig sei.|
+
+
+| *ID* |B-18|
+| *Bezeichnung* |Aufruf der Seiten account.php, addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, detail.php, logout.php, privileges.php, privilegesHandler.php, shop.php, shoppingCart.php, shoppingCartHandler.php|
+| *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
+| *Handlung* |Es werden die genannten Seiten aufgerufen.|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Man wird auf die Seite login.php weitergeleitet.|
+
+** Benutzer Testfälle
+Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Default-Berechtigungen benötigt wird.
+
+| *ID* |D-01| TODO
+| *Bezeichnung* |Aufruf der Seite resetPassword.php mit ungültigem Parameter-Wert "token"|
+| *Vorbedingungen* |Abgeschlossene Installation gemäss der Installationsanleitung.|
+| *Handlung* |Es wird die Seite resetPassword.php mit ungültigem Parameter-Werten "token" (bspw. /resetPassword.php?token=123) aufgerufen|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Man wird auf die Seite forgotPassword.php weitergeleitet und es wird eine Nachricht angezeigt, dass dieser Link ungültig sei.|
 * Testergebnisse
