@@ -11,7 +11,6 @@ Es wurde darauf geachtet, die "Kommunikation" zwischen den einzelnen Seiten zu e
 Dies wurde beispielsweise an folgenden Fällen ermöglicht: Der Benutzer möchte sein Passwort zurücksetzen und fordert unter `forgotPassword.php` einen Link an. Er lässt diesen jedoch auslaufen. Dennoch drückt er dann auf den Link und öffnet somit `resetPassword.php` dieses File merkt, dass der Link abgelaufen ist und sendet den Benutzer an `forgotPassword.php` zurück, welche dann eine passende Meldung anzeigt.
 Ähnliche Meldungen passieren an folgenden Orten:
 `register.php` -> `login.php` (Registrierung erfolgreich)
-
 `resetPassword.php` -> `login.php` (Zurücksetzten des Passworts erfolgreich)
 `logout.php` -> `login.php` (Ausloggen erfolgreich)
 `shoppingCart.php` -> `shop.php` (Bestellung abgeschickt)
