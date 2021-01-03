@@ -5,7 +5,7 @@ Vorausgesetzt sind jedoch folgende Dinge: Eine MariaDB-Datenbank (Syntax sollte 
 Die Anleitung richtet sich an fortgeschrittene Benutzer. Die XAMPP-Installation ist nicht teil dieser Anleitung.
 
 ## Schritt 1: Der Code
-Als erstes gilts alle Dateien des Repositorys herunterzuladen. Dazu [hier](https://github.com/hdptrck/webshop/archive/main.zip) klicken. Das ZIP anschliessend am gewünschten Ort entpacken. Für uns sind die Order "install" und "webroot" sowie die Datei `pw.inc.php` relevant. Wo die Dateien/Ordner auf dem Betriebssystem abgelegt werden, spielt keine Rolle. Wichtig ist jedoch, dass die Beziehung zwischen `pw.inc.php` und "webroot" bestehen bleibt. Der Ordner "webroot" kann bei Bedarf auch umbenannt werden.
+Als erstes gilts alle Dateien des Repositorys herunterzuladen. Dazu [hier](https://github.com/hdptrck/webshop/archive/main.zip) klicken. Das ZIP anschliessend am gewünschten Ort entpacken. Für uns sind die Order `install` und `webroot` sowie die Datei `pw.inc.php` relevant. Wo die Dateien/Ordner auf dem Betriebssystem abgelegt werden, spielt keine Rolle. Wichtig ist jedoch, dass die Beziehung zwischen `pw.inc.php` und `webroot` bestehen bleibt. Der Ordner `webroot` kann bei Bedarf auch umbenannt werden.
 
 ## Schritt 2: Webserver Konfiguration
 Nun muss der Webserver so konfiguriert werden, dass es die Dateien auch anzeigt.
@@ -14,11 +14,11 @@ In der `httpd.conf` (Bei XAMPP für Windows ist diese unter C:\xampp\apache\conf
 `DocumentRoot "C:/Pfad/zu/den/Dateien/webshop/webroot"`
 
 ## Schritt 3: Datenbank Setup
-Die Dateien welche für die Datenbank relevant sind, wurden bereits mitgeliefert und befinden sich im heruntergeladenen Ordner "install".
+Die Dateien welche für die Datenbank relevant sind, wurden bereits mitgeliefert und befinden sich im heruntergeladenen Ordner `install`.
 Als erstes muss nun die Datei `db_setup.sql` in die Datenbank eingelesen werden:
 `mysql -u {USER} < "C:\Pfad\zu\den\Dateien\webshop\install\db_setup.sql"`
 An dieser Stelle wäre die Webapp praktisch funktionstüchtig.
-Wenn wir nun Beispiel-Daten haben möchten, kann auch noch die Datei "insert_values.sql" eingelesen werden:
+Wenn wir nun Beispiel-Daten haben möchten, kann auch noch die Datei `insert_values.sql` eingelesen werden:
 `mysql -u {USER} < "C:\Pfad\zu\den\Dateien\webshop\install\insert_values.sql"
 _Der Platzhalter {USER} muss mit einem auf Ihrem System vorhandenen Datenbank Benutzer substituiert werden._
 In den Beispieldaten sind auch drei WebShop-Benutzer (mit unterschiedlichen Rollen) mit den Logindaten _a@a.a_ / Password: _a_, _b@b.b_ / _b_, _c@c.c_ / _c_ vorhanden.
