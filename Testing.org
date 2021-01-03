@@ -608,7 +608,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Mat
 Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Root-Berechtigungen benötigt wird.
 
 | *ID* |R-01|
-| *Bezeichnung* |Testen der MAterialverwalter-Testfälle|
+| *Bezeichnung* |Testen der Materialverwalter-Testfälle|
 | *Vorbedingungen* |Es muss ein Account mit Root-Berechtigungen zur Verfügung stehen. Ausserdem mussten die Testfälle M-01 bis M-02 und M-04 bis M-17 erfolgreich abgeschlossen worden sein.|
 | *Handlung* |Es werden die Testfälle M-01 bis M-02 und M-04 bis M-17 mit Root-Berechtigung durchgeführt.|
 | *Eingabedaten* |Diverse|
@@ -637,6 +637,23 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 | *Handlung* |Der Status eines Benutzers wird geändert|
 | *Eingabedaten* |Klick auf die Checkbox "Aktiv" eines Benutzers|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass die Anpassung erfolgreich war.|
+
+** Weitere
+Nachfolgend werden alle Testfälle beschrieben, die nicht simpel in eine der oberen Kategorien eingeteilt werden können. Dennoch werden für alle Tests Root-Berechtigungen benötigt.
+
+| *ID* |W-01|
+| *Bezeichnung* |Script-Injections|
+| *Vorbedingungen* |Alle vorgehenden Testfälle müssen erfolgreich abgeschlossen worden sein.|
+| *Handlung* |In diversen Eingabefeldern werden Script-Injections versucht|
+| *Eingabedaten* |Diverse|
+| *Erwartetes Ergebnis* |Bei keiner Eingabe resp. Ausgabe ist eine Script-Injection möglich.|
+
+| *ID* |W-02|
+| *Bezeichnung* |SQL-Injections|
+| *Vorbedingungen* |Alle vorgehenden Testfälle müssen erfolgreich abgeschlossen worden sein.|
+| *Handlung* |In diversen Eingabefeldern werden SQL-Injections versucht|
+| *Eingabedaten* |Diverse|
+| *Erwartetes Ergebnis* |Bei keiner Eingabe ist eine SQL-Injection möglich.|
 
 * Testergebnisse
 ** Basis
@@ -823,7 +840,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
-| *Test durchgeführt von* |Patrick Heid|
+| *Test durchgeführt von* |Alexander Stammherr|
 
 
 | *ID* |D-05|
@@ -831,7 +848,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
-| *Test durchgeführt von* |Patrick Heid|
+| *Test durchgeführt von* |Alexander Stammherr|
 
 
 | *ID* |D-06|
@@ -839,7 +856,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
-| *Test durchgeführt von* |Patrick Heid|
+| *Test durchgeführt von* |Alexander Stammherr|
 
 
 | *ID* |D-07|
@@ -1229,7 +1246,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 ** Root
 
 | *ID* |R-01|
-| *Bezeichnung* |Testen der MAterialverwalter-Testfälle|
+| *Bezeichnung* |Testen der Materialverwalter-Testfälle|
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
@@ -1258,3 +1275,20 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
 | *Test durchgeführt von* |Patrick Heid|
+
+** Weitere
+
+| *ID* |W-01|
+| *Bezeichnung* |Script-Injections|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Alexander Stammherr|
+
+
+| *ID* |W-02|
+| *Bezeichnung* |SQL-Injections|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Alexander Stammherr|
