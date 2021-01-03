@@ -331,4 +331,12 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
 
+
+| *ID* |D-22|
+| *Bezeichnung* |Auswählen eines Produkts|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
+| *Handlung* |Auf der Seite shop.php wird ein Artikel mit einem Klick ausgewählt|
+| *Eingabedaten* |Klick auf Artikel|
+| *Erwartetes Ergebnis* |Es wird die Seite detail.php geladen welche die Details des ausgewählten Artikels anzeigt|
+
 * Testergebnisse
