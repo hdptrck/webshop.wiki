@@ -253,7 +253,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-13|
-| *Bezeichnung* |Angewähltes Remember Me funktioniert|
+| *Bezeichnung* |Angewähltes Remember Me|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-03|
 | *Handlung* |Der Browser wird neu gestartet. Anschliessend wird die URL des Servers aufgerufen. (Bei lokalen Installationen "localhost")|
 | *Eingabedaten* |Keine|
@@ -261,7 +261,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-14|
-| *Bezeichnung* |Logout mit ehemaligem Remember Me funktioniert|
+| *Bezeichnung* |Logout mit ehemaligem Remember Me|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-13|
 | *Handlung* |Es wird sich ausgeloggt.|
 | *Eingabedaten* |Klick auf Logout|
@@ -269,7 +269,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-15|
-| *Bezeichnung* |Berechtigte Seiten können geladen werden|
+| *Bezeichnung* |Berechtigte Seiten mit Default-Berechtigungen laden|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
 | *Handlung* |Es wird versucht die Seiten account.php und shoppingCart.php zu laden|
 | *Eingabedaten* |Keine|
@@ -277,9 +277,9 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-16|
-| *Bezeichnung* |Unberechtigte Seiten können nicht geladen werden|
+| *Bezeichnung* |Unberechtigte Seiten mit Default-Berechtigungen laden|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
-| *Handlung* |Es wird versucht die Seiten account.php, addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, detail.php, logout.php, privileges.php und privilegesHandler.php zu laden|
+| *Handlung* |Es wird versucht die Seiten addProduct.php, admin.php, adminOrderHandler.php, deleteItem.php, privileges.php und privilegesHandler.php zu laden|
 | *Eingabedaten* |Keine|
 | *Erwartetes Ergebnis* |Die Seite shop.php wird geladen|
 
@@ -329,15 +329,15 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-20|
 | *Handlung* |Auf der Login-Seite werden die neuen Anmeldeinformationen (neues Passwort) eingegeben und anschliessend auf "ANMELDEN" geklickt.|
 | *Eingabedaten* |Vollständige Eingabe und anschliessend ein Klick auf "ANMELDEN"|
-| *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
+| *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen.|
 
 
 | *ID* |D-22|
 | *Bezeichnung* |Auswählen eines Produkts|
-| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03 in der Datenbank müssen aktive Produkte vorhanden sein|
 | *Handlung* |Auf der Seite shop.php wird ein Artikel mit einem Klick ausgewählt|
 | *Eingabedaten* |Klick auf Artikel|
-| *Erwartetes Ergebnis* |Es wird die Seite detail.php geladen welche die Details des ausgewählten Artikels anzeigt|
+| *Erwartetes Ergebnis* |Es wird die Seite detail.php geladen welche die Details des ausgewählten Artikels anzeigt.|
 
 
 | *ID* |D-23|
@@ -345,7 +345,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
 | *Handlung* |Es wird die Seite detail.php ohne den Parameter "id" aufgerufen|
 | *Eingabedaten* |Keine|
-| *Erwartetes Ergebnis* |Man wird auf die Seite 404.html weitergeleitet|
+| *Erwartetes Ergebnis* |Man wird auf die Seite 404.html weitergeleitet.|
 
 
 | *ID* |D-24|
@@ -353,7 +353,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
 | *Handlung* |Es wird die Seite detail.php mit ungültigem Parameter-Werten "id" (bspw. /detail.php?id=xyz) aufgerufen|
 | *Eingabedaten* |Keine|
-| *Erwartetes Ergebnis* |Man wird auf die Seite 404.html weitergeleitet|
+| *Erwartetes Ergebnis* |Man wird auf die Seite 404.html weitergeleitet.|
 
 
 | *ID* |D-25|
@@ -361,7 +361,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
 | *Handlung* |Es wird im shop.php der Warenkorb aufgerufen|
 | *Eingabedaten* |Klick auf den Warenkorb|
-| *Erwartetes Ergebnis* |Es wird der Warenkorb angezeigt. Ausserdem ist der Button "BESTELLUNG ABSCHICKEN" deaktiviert|
+| *Erwartetes Ergebnis* |Es wird der Warenkorb angezeigt. Ausserdem ist der Button "BESTELLUNG ABSCHICKEN" deaktiviert.|
 
 
 | *ID* |D-26|
@@ -369,7 +369,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-22|
 | *Handlung* |Auf der aufgegangenen Seite detail.php wird die Anzahl verändert und das Produkt mit einem Klick auf "ZUR BESTELLUNG HINZUFÜGEN" zum Warenkorb hinzugefügt.|
 | *Eingabedaten* |Ändern der Anzahl und Klick auf "ZUR BESTELLUNG HINZUFÜGEN"|
-| *Erwartetes Ergebnis* |Es wird eine Meldung angezeigt, dass das Produkt zum Warenkorb hinzugefügt wurde und beim Warenkorb-Symbol wird eine "1" angezeigt|
+| *Erwartetes Ergebnis* |Es wird eine Meldung angezeigt, dass das Produkt zum Warenkorb hinzugefügt wurde und beim Warenkorb-Symbol wird eine "1" angezeigt.|
 
 
 | *ID* |D-27|
@@ -385,7 +385,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
 | *Handlung* |Im Warenkorb werden beliebige Eingabedaten verändert. Anschliessend wird die Seite neu aufgerufen.|
 | *Eingabedaten* |Ändern von Daten|
-| *Erwartetes Ergebnis* |Auch nach dem neu Laden sind die (geänderten) Daten noch präsent|
+| *Erwartetes Ergebnis* |Auch nach dem neu Laden sind die (geänderten) Daten noch präsent.|
 
 
 | *ID* |D-29|
@@ -412,11 +412,86 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
 
 
-| *ID* |D-31|
+| *ID* |D-32|
 | *Bezeichnung* |Nicht-Auswählen des Bereitstellungortes von Daten auf der shoppingCart.php|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
 | *Handlung* |Auf der Seite shoppingCart.php werden alle Daten vollständig (ausser Bereitstellungsort) eingetragen. Der Bereitstellungsort wird nicht ausgewählt, dennoch wird auf "BESTELLUNG ABSCHICKEN" geklickt|
 | *Eingabedaten* |Ausfüllen aller Daten (ausser Bereitstellungsort), Klick auf "BESTELLUNG ABSCHICKEN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass dieser Bereitstellungsort nicht verfügbar sei.|
+
+
+| *ID* |D-33|
+| *Bezeichnung* |Auswählen ungültiger Zeiten im Warenkorb|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
+| *Handlung* |Es wird versucht, im Warenkorb ungültige Zeiten auszuwählen. (Abholzeitpunkt vor dem aktuellen Zeitpunkt, Zurückbringzeitpunkt vor dem Abholzeitpunkt)|
+| *Eingabedaten* |Ungültige Zeitpunkte|
+| *Erwartetes Ergebnis* |Es ist nicht möglich ungültige Zeitpunkte auszuwählen.|
+
+
+| *ID* |D-34|
+| *Bezeichnung* |Eingabe von korrekten Daten auf der shoppingCart.php|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
+| *Handlung* |Auf der Seite shoppingCart.php werden alle Daten vollständig und korrekt eingetragen. Anschliessend wird auf "BESTELLUNG ABSCHICKEN" geklickt.|
+| *Eingabedaten* |Daten in allen Feldern. Anschliessend Klick auf "BESTELLUNG ABSCHICKEN"|
+| *Erwartetes Ergebnis* |Man wird auf die shop.php weitergeleitet, welche eine Nachricht ausgibt, dass der Vorgang erfolgreich war.|
+
+
+| *ID* |D-35|
+| *Bezeichnung* |Aufrufen des Warenkorbs nach Abschicken|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-34|
+| *Handlung* |Es wird im shop.php der Warenkorb aufgerufen|
+| *Eingabedaten* |Klick auf den Warenkorb|
+| *Erwartetes Ergebnis* |Es wird der Warenkorb angezeigt. Es sind keine Angaben der vorherigen Bestellung mehr vorhanden.|
+
+** Materialverwalter Testfälle
+Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Materialverwalter-Berechtigungen benötigt wird.
+
+
+| *ID* |M-01|
+| *Bezeichnung* |Testen der Default-Testfälle|
+| *Vorbedingungen* |Es muss ein Account mit Materialverwalter-Berechtigungen zur Verfügung stehen. Ausserdem mussten die Testfälle D-01 bis D-15 und D-17 bis D-35 erfolgreich abgeschlossen worden sein.|
+| *Handlung* |Es werden die Testfälle die Testfälle D-01 bis D-15 und D-17 bis D-35 mit Materialverwalter-Berechtigung durchgeführt.|
+| *Eingabedaten* |Diverse|
+| *Erwartetes Ergebnis* |Alle Testfälle werden mit den selben Ergebnissen wie die ursprünglichen Testfälle abgeschlossen.|
+
+
+| *ID* |M-02|
+| *Bezeichnung* |Berechtigte Seiten können mit Materialverwalter-Berechtigungen geladen werden|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-01|
+| *Handlung* |Es wird versucht die Seiten addProduct.php, admin.php, adminOrderHandler.php und deleteItem.php zu laden|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die angeforderten Seiten werden geladen|
+
+
+| *ID* |M-03|
+| *Bezeichnung* |Unberechtigte Seiten können mit Materialverwalter-Berechtigungen nicht geladen werden|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-02|
+| *Handlung* |Es wird versucht die Seiten privileges.php und privilegesHandler.php zu laden|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die Seite shop.php wird geladen|
+
+
+| *ID* |M-04|
+| *Bezeichnung* |Hinzufügen eines Produkts mit unvollständigen Angaben|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-02|
+| *Handlung* |Auf der Seite addProduct.php werden nicht alle obligatorischen Felder ausgefüllt, dennoch wird auf "PRODUKT HINZUFÜGEN" geklickt.|
+| *Eingabedaten* |Unvollständige/Keine Daten, Klick auf "PRODUKT HINZUFÜGEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
+
+
+| *ID* |M-05|
+| *Bezeichnung* |Hinzufügen eines Produkts ohne Bild/Beschreibung|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-02|
+| *Handlung* |Auf der Seite addProduct.php werden alle obligatorischen Felder ausgefüllt, anschliessend wird auf "PRODUKT HINZUFÜGEN" geklickt.|
+| *Eingabedaten* |Vollständige Daten, Klick auf "PRODUKT HINZUFÜGEN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Produkt erfolgreich hinzugefügt wurde.|
+
+
+| *ID* |M-06|
+| *Bezeichnung* |Hinzufügen eines Produkts mit Bild/Beschreibung|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-02|
+| *Handlung* |Auf der Seite addProduct.php werden alle obligatorischen Felder ausgefüllt, ausserdem wird ein Bild (welches den Vorgaben entspricht) und eine Beschreibung hinzugefügt. Anschliessend wird auf "PRODUKT HINZUFÜGEN" geklickt.|
+| *Eingabedaten* |Vollständige Daten inkl. Bild/Beschreibung, Klick auf "PRODUKT HINZUFÜGEN"|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Produkt erfolgreich hinzugefügt wurde.|
 
 * Testergebnisse
