@@ -624,7 +624,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 
 
 | *ID* |R-03|
-| *Bezeichnung* |Ändern einer Rolle eines Benutzers|
+| *Bezeichnung* |Ändern der Rolle eines Benutzers|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test R-02|
 | *Handlung* |Die Rolle eines Benutzers wird geändert|
 | *Eingabedaten* |Ändern der Rolle|
@@ -632,7 +632,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 
 
 | *ID* |R-04|
-| *Bezeichnung* |Ändern eines Zustandes eines Benutzers|
+| *Bezeichnung* |Ändern des Zustandes eines Benutzers|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test R-02|
 | *Handlung* |Der Status eines Benutzers wird geändert|
 | *Eingabedaten* |Klick auf die Checkbox "Aktiv" eines Benutzers|
@@ -1262,7 +1262,7 @@ Nachfolgend werden alle Testfälle beschrieben, die nicht simpel in eine der obe
 
 
 | *ID* |R-03|
-| *Bezeichnung* |Ändern einer Rolle eines Benutzers|
+| *Bezeichnung* |Ändern der Rolle eines Benutzers|
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
@@ -1270,7 +1270,7 @@ Nachfolgend werden alle Testfälle beschrieben, die nicht simpel in eine der obe
 
 
 | *ID* |R-04|
-| *Bezeichnung* |Ändern eines Zustandes eines Benutzers|
+| *Bezeichnung* |Ändern des Zustandes eines Benutzers|
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
