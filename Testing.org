@@ -450,7 +450,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Mat
 | *ID* |M-01|
 | *Bezeichnung* |Testen der Default-Testfälle|
 | *Vorbedingungen* |Es muss ein Account mit Materialverwalter-Berechtigungen zur Verfügung stehen. Ausserdem mussten die Testfälle D-01 bis D-15 und D-17 bis D-35 erfolgreich abgeschlossen worden sein.|
-| *Handlung* |Es werden die Testfälle die Testfälle D-01 bis D-15 und D-17 bis D-35 mit Materialverwalter-Berechtigung durchgeführt.|
+| *Handlung* |Es werden die Testfälle D-01 bis D-15 und D-17 bis D-35 mit Materialverwalter-Berechtigung durchgeführt.|
 | *Eingabedaten* |Diverse|
 | *Erwartetes Ergebnis* |Alle Testfälle werden mit den selben Ergebnissen wie die ursprünglichen Testfälle abgeschlossen.|
 
@@ -493,5 +493,136 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Mat
 | *Handlung* |Auf der Seite addProduct.php werden alle obligatorischen Felder ausgefüllt, ausserdem wird ein Bild (welches den Vorgaben entspricht) und eine Beschreibung hinzugefügt. Anschliessend wird auf "PRODUKT HINZUFÜGEN" geklickt.|
 | *Eingabedaten* |Vollständige Daten inkl. Bild/Beschreibung, Klick auf "PRODUKT HINZUFÜGEN"|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass das Produkt erfolgreich hinzugefügt wurde.|
+
+
+| *ID* |M-07|
+| *Bezeichnung* |Überprüfen der hinzugefügten Produkte|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-05 und M-06|
+| *Handlung* |Überprüfen ob auf der Seite shop.php die beiden hinzugefügten Produkte (eines davon inkl. Bild) angezeigt werden. Mit einem Klick auf die Produkte werden die korrekten Details angezeigt.|
+| *Eingabedaten* |Klick auf die Produkte|
+| *Erwartetes Ergebnis* |Beide Produkte zeigen alle Informationen korrekt an.|
+
+
+| *ID* |M-08|
+| *Bezeichnung* |Bearbeiten eines Produkts|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-02|
+| *Handlung* |Mit einem Klick auf den Stift auf der Seite detail.php wird versucht ein Produkt zu bearbeiten. Anschliessend werden die Angaben geändert und mit einem Klick auf "PRODUKT ÄNDERN" die Angaben gespeichert.|
+| *Eingabedaten* |Klick auf Stift, Ändern der Daten, Klick auf "PRODUKT ÄNDERN"|
+| *Erwartetes Ergebnis* |Es wird die Seite addProduct.php geladen, auf der die Informationen des Produkts bereits voreingefüllt sind. Nach einem Klick auf "PRODUKT ÄNDERN" wird ein Hinweis angezeigt, dass das Produkt gerändert wurde.|
+
+
+| *ID* |M-09|
+| *Bezeichnung* |Überprüfen des geänderten Produkts|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-08|
+| *Handlung* |Überprüfen ob auf der Seite shop.php das geänderte Produkt korrekt angezeigt werden. Mit einem Klick auf die Produkte werden die korrekten Details angezeigt.|
+| *Eingabedaten* |Klick auf das Produkt|
+| *Erwartetes Ergebnis* |Das Produkt zeigt alle Informationen korrekt an.|
+
+
+| *ID* |M-10|
+| *Bezeichnung* |Löschen eines Produkts|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-02|
+| *Handlung* |Mit einem Klick auf den Mülleimer auf der Seite detail.php wird versucht ein Produkt zu löschen.|
+| *Eingabedaten* |Klick auf Mülleimer|
+| *Erwartetes Ergebnis* |Es wird ein Bestätigungsdialog angezeigt.|
+
+
+| *ID* |M-11|
+| *Bezeichnung* |Abbrechen des Löschen eines Produkts|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-10|
+| *Handlung* |Im aufgegangenen Bestätigungsdialog wird auf "Abbrechen" geklickt|
+| *Eingabedaten* |Klick auf "Abbrechen"|
+| *Erwartetes Ergebnis* |Der Bestätigungsdialog verschwindet.|
+
+
+| *ID* |M-12|
+| *Bezeichnung* |Bestätigen des Löschen eines Produkts|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-10|
+| *Handlung* |Im aufgegangenen Bestätigungsdialog wird auf "Ok" geklickt|
+| *Eingabedaten* |Klick auf "Ok"|
+| *Erwartetes Ergebnis* |Der Bestätigungsdialog verschwindet. Die Seite shop.php wird geladen und es wird ein Hinweis gezeigt, dass das Produkt gelöscht wurde.|
+
+
+| *ID* |M-12|
+| *Bezeichnung* |Anzeigen der Bestellungen|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-34 und M-02|
+| *Handlung* |Auf der Seite admin.php werden alle aktiven Bestellungen angezeigt|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die Bestellungen werden angezeigt. Alle Schlüsselinformationen werden korrekt angezeigt. Die einzelnen Gegenstände sind versteckt.|
+
+
+| *ID* |M-13|
+| *Bezeichnung* |Anzeigen der Bestellungsdetails|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-12|
+| *Handlung* |Mit einem Klick auf "DETAILS ANZEIGEN" respektive anschliessend "DETAILS AUSBLENDEN" können die einzelnen Gegenstände angezeigt/versteckt werden.|
+| *Eingabedaten* |Klick auf "DETAILS ANZEIGEN" resp. "DETAILS AUSBLENDEN"|
+| *Erwartetes Ergebnis* |Die Details werden angezeigt/versteckt ohne die Seite neu zu laden.|
+
+
+| *ID* |M-14|
+| *Bezeichnung* |Bereitstellen einer Bestellung|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-12|
+| *Handlung* |Mit einem Klick auf "BESTELLUNG BEREITGESTELLT" kann die Bestellung bereitgestellt werden.|
+| *Eingabedaten* |Klick auf "BESTELLUNG BEREITGESTELLT"|
+| *Erwartetes Ergebnis* |Der Button ändert seinen Text auf "BESTELLUNG ZURÜCKGEGEBEN".|
+
+
+| *ID* |M-15|
+| *Bezeichnung* |Überprüfen der bereitgestellten Bestellung|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-14|
+| *Handlung* |Neu laden der Seite|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Der dunkelblaue Button hat den Text "BESTELLUNG ZURÜCKGEGEBEN".|
+
+
+| *ID* |M-16|
+| *Bezeichnung* |Zurücknehmen einer Bestellung|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-15|
+| *Handlung* |Mit einem Klick auf "BESTELLUNG ZURÜCKGEGEBEN" kann die Bestellung zurückgenommen/abgeschlossen werden.|
+| *Eingabedaten* |Klick auf "BESTELLUNG ZURÜCKGEGEBEN"|
+| *Erwartetes Ergebnis* |Die gesamte Bestellung verschwindet.|
+
+
+| *ID* |M-17|
+| *Bezeichnung* |Überprüfen der zurückgenommenen Bestellung|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test M-16|
+| *Handlung* |Neu laden der Seite|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die Bestellung ist weiterhin verschwunden.|
+
+** Root Testfälle
+Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Root-Berechtigungen benötigt wird.
+
+
+| *ID* |R-01|
+| *Bezeichnung* |Testen der MAterialverwalter-Testfälle|
+| *Vorbedingungen* |Es muss ein Account mit Root-Berechtigungen zur Verfügung stehen. Ausserdem mussten die Testfälle M-01 bis M-02 und M-04 bis M-17 erfolgreich abgeschlossen worden sein.|
+| *Handlung* |Es werden die Testfälle M-01 bis M-02 und M-04 bis M-17 mit Root-Berechtigung durchgeführt.|
+| *Eingabedaten* |Diverse|
+| *Erwartetes Ergebnis* |Alle Testfälle werden mit den selben Ergebnissen wie die ursprünglichen Testfälle abgeschlossen.|
+
+
+| *ID* |R-02|
+| *Bezeichnung* |Berechtigte Seite kann mit Root-Berechtigungen geladen werden|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test R-01|
+| *Handlung* |Es wird versucht die Seite privileges.php zu laden|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die angeforderte Seite wird geladen und es werden alle Benutzer angezeigt.|
+
+
+| *ID* |R-03|
+| *Bezeichnung* |Ändern einer Rolle eines Benutzers|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test R-02|
+| *Handlung* |Die Rolle eines Benutzers wird geändert|
+| *Eingabedaten* |Ändern der Rolle|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass die Rolle erfolgreich geändert wurde|
+
+
+| *ID* |R-04|
+| *Bezeichnung* |Ändern eines Zustandes eines Benutzers|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test R-02|
+| *Handlung* |Der Status eines Benutzers wird geändert|
+| *Eingabedaten* |Klick auf die Checkbox "Aktiv" eines Benutzers|
+| *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass die Anpassung erfolgreich war.|
 
 * Testergebnisse
