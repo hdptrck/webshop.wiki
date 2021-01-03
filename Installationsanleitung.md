@@ -19,7 +19,7 @@ Als erstes muss nun die Datei `db_setup.sql` in die Datenbank eingelesen werden:
 `mysql -u {USER} < "C:\Pfad\zu\den\Dateien\webshop\install\db_setup.sql"`
 An dieser Stelle wäre die Webapp praktisch funktionstüchtig.
 Wenn wir nun Beispiel-Daten haben möchten, kann auch noch die Datei `insert_values.sql` eingelesen werden:
-`mysql -u {USER} < "C:\Pfad\zu\den\Dateien\webshop\install\insert_values.sql"
+`mysql -u {USER} < "C:\Pfad\zu\den\Dateien\webshop\install\insert_values.sql"`
 _Der Platzhalter {USER} muss mit einem auf Ihrem System vorhandenen Datenbank Benutzer substituiert werden._
 In den Beispieldaten sind auch drei WebShop-Benutzer (mit unterschiedlichen Rollen) mit den Logindaten _a@a.a_ / Password: _a_, _b@b.b_ / _b_, _c@c.c_ / _c_ vorhanden.
 
