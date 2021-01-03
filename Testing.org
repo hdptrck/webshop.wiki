@@ -180,17 +180,17 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-02|
-| *Bezeichnung* |Einloggen mit gültigem Passwort und abgewähltem Remember Me|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und abgewähltem "Angemeldet bleiben"|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15|
-| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben und das Remember Me ist abgewählt|
+| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben und das "Angemeldet bleiben" ist abgewählt|
 | *Eingabedaten* |Eintragen gültiger Anmeldedaten und anschliessend ein Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
 
 
 | *ID* |D-03|
-| *Bezeichnung* |Einloggen mit gültigem Passwort und angewähltem Remember Me|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und angewähltem "Angemeldet bleiben"|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test B-15|
-| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben und das Remember Me ist angewählt|
+| *Handlung* |Auf der Login-Seite werden gültige Anmeldedaten eingegeben und das "Angemeldet bleiben" ist angewählt|
 | *Eingabedaten* |Eintragen gültiger Anmeldedaten und anschliessend ein Klick auf "ANMELDEN"|
 | *Erwartetes Ergebnis* |Es wird die Seite shop.php geladen|
 
@@ -268,7 +268,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-13|
-| *Bezeichnung* |Angewähltes Remember Me|
+| *Bezeichnung* |Angewähltes "Angemeldet bleiben"|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-03|
 | *Handlung* |Der Browser wird neu gestartet. Anschliessend wird die URL des Servers aufgerufen. (Bei lokalen Installationen "localhost")|
 | *Eingabedaten* |Keine|
@@ -276,7 +276,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 
 
 | *ID* |D-14|
-| *Bezeichnung* |Logout mit ehemaligem Remember Me|
+| *Bezeichnung* |Logout mit ehemaligem "Angemeldet bleiben"|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-13|
 | *Handlung* |Es wird sich ausgeloggt.|
 | *Eingabedaten* |Klick auf Logout|
@@ -820,7 +820,7 @@ Nachfolgend werden alle Testfälle beschrieben, die nicht simpel in eine der obe
 
 
 | *ID* |D-02|
-| *Bezeichnung* |Einloggen mit gültigem Passwort und abgewähltem Remember Me|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und abgewähltem "Angemeldet bleiben"|
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
@@ -828,7 +828,7 @@ Nachfolgend werden alle Testfälle beschrieben, die nicht simpel in eine der obe
 
 
 | *ID* |D-03|
-| *Bezeichnung* |Einloggen mit gültigem Passwort und angewähltem Remember Me|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und angewähltem "Angemeldet bleiben"|
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
@@ -908,7 +908,7 @@ Nachfolgend werden alle Testfälle beschrieben, die nicht simpel in eine der obe
 
 
 | *ID* |D-13|
-| *Bezeichnung* |Angewähltes Remember Me|
+| *Bezeichnung* |Angewähltes "Angemeldet bleiben"|
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
@@ -916,7 +916,7 @@ Nachfolgend werden alle Testfälle beschrieben, die nicht simpel in eine der obe
 
 
 | *ID* |D-14|
-| *Bezeichnung* |Logout mit ehemaligem Remember Me|
+| *Bezeichnung* |Logout mit ehemaligem "Angemeldet bleiben"|
 | *Erfolg* |Ja|
 | *Bemerkung* ||
 | *Datum* |03.01.2020|
