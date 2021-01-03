@@ -86,7 +86,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Bezeichnung* |Unvollständige Eingabe von Daten auf der register.php|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test B-01|
 | *Handlung* |Auf der Seite register.php werden unvollständige Daten eingetragen, dennoch wird auf "REGISTRIEREN" geklickt|
-| *Eingabedaten* |Klick auf "REGISTRIEREN"|
+| *Eingabedaten* |Unvollständiges Ausfüllen der Daten, Klick auf "REGISTRIEREN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
 
 
@@ -402,5 +402,21 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Handlung* |Die Warenkorb-Seite wird neu geladen|
 | *Eingabedaten* |Keine|
 | *Erwartetes Ergebnis* |Die Ansicht des Warenkorbs verändert sich nicht.|
+
+
+| *ID* |D-31|
+| *Bezeichnung* |Unvollständige Eingabe von Daten auf der shoppingCart.php|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
+| *Handlung* |Auf der Seite shoppingCart.php werden unvollständige Daten (ausser Bereitstellungsort) eingetragen, dennoch wird auf "BESTELLUNG ABSCHICKEN" geklickt|
+| *Eingabedaten* |Unvollständiges Ausfüllen der Daten, Klick auf "BESTELLUNG ABSCHICKEN"|
+| *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
+
+
+| *ID* |D-31|
+| *Bezeichnung* |Nicht-Auswählen des Bereitstellungortes von Daten auf der shoppingCart.php|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
+| *Handlung* |Auf der Seite shoppingCart.php werden alle Daten vollständig (ausser Bereitstellungsort) eingetragen. Der Bereitstellungsort wird nicht ausgewählt, dennoch wird auf "BESTELLUNG ABSCHICKEN" geklickt|
+| *Eingabedaten* |Ausfüllen aller Daten (ausser Bereitstellungsort), Klick auf "BESTELLUNG ABSCHICKEN"|
+| *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
 
 * Testergebnisse
