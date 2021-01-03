@@ -1,3 +1,17 @@
+* Inhaltsverzeichnis
+** [[https://github.com/hdptrck/webshop/wiki/Testing#testfälle][Testfälle]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#basis][Basis]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#default][Default]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#materialverwalter][Materialverwalter]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#root][Root]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#weitere][Weitere]]
+** [[https://github.com/hdptrck/webshop/wiki/Testing#testergebnisse][Testergebnisse]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#basis-1][Basis]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#default-1][Default]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#materialverwalter-1][Materialverwalter]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#root-1][Root]]
+*** [[https://github.com/hdptrck/webshop/wiki/Testing#weitere-1][Weitere]]
+
 * Testfälle
 ** Basis
 Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt wird.
@@ -153,7 +167,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Eingabedaten* |Keine|
 | *Erwartetes Ergebnis* |Man wird auf die Seite login.php weitergeleitet.|
 
-** Benutzer
+** Default
 Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Default-Berechtigungen benötigt wird.
 
 | *ID* |D-01|
@@ -592,7 +606,6 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Mat
 ** Root
 Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Root-Berechtigungen benötigt wird.
 
-
 | *ID* |R-01|
 | *Bezeichnung* |Testen der MAterialverwalter-Testfälle|
 | *Vorbedingungen* |Es muss ein Account mit Root-Berechtigungen zur Verfügung stehen. Ausserdem mussten die Testfälle M-01 bis M-02 und M-04 bis M-17 erfolgreich abgeschlossen worden sein.|
@@ -626,7 +639,6 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 
 * Testergebnisse
 ** Basis
-Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt wird.
 
 | *ID* |B-01|
 | *Bezeichnung* |Test der Installation|
@@ -779,8 +791,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Datum* |03.01.2020|
 | *Test durchgeführt von* |Patrick Heid|
 
-** Benutzer
-Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Default-Berechtigungen benötigt wird.
+** Default
 
 | *ID* |D-01|
 | *Bezeichnung* |Einloggen mit falschem Passwort|
@@ -1070,8 +1081,6 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Test durchgeführt von* |Patrick Heid|
 
 ** Materialverwalter
-Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Materialverwalter-Berechtigungen benötigt wird.
-
 
 | *ID* |M-01|
 | *Bezeichnung* |Testen der Default-Testfälle|
@@ -1217,8 +1226,6 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Mat
 | *Test durchgeführt von* |Patrick Heid|
 
 ** Root
-Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Root-Berechtigungen benötigt wird.
-
 
 | *ID* |R-01|
 | *Bezeichnung* |Testen der MAterialverwalter-Testfälle|
