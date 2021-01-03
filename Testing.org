@@ -1,5 +1,5 @@
 * Testfälle
-** Basis Testfälle
+** Basis
 Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt wird.
 
 | *ID* |B-01|
@@ -153,7 +153,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt 
 | *Eingabedaten* |Keine|
 | *Erwartetes Ergebnis* |Man wird auf die Seite login.php weitergeleitet.|
 
-** Benutzer Testfälle
+** Benutzer
 Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Default-Berechtigungen benötigt wird.
 
 | *ID* |D-01|
@@ -443,9 +443,8 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Eingabedaten* |Klick auf den Warenkorb|
 | *Erwartetes Ergebnis* |Es wird der Warenkorb angezeigt. Es sind keine Angaben der vorherigen Bestellung mehr vorhanden.|
 
-** Materialverwalter Testfälle
+** Materialverwalter
 Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Materialverwalter-Berechtigungen benötigt wird.
-
 
 | *ID* |M-01|
 | *Bezeichnung* |Testen der Default-Testfälle|
@@ -590,7 +589,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Mat
 | *Eingabedaten* |Keine|
 | *Erwartetes Ergebnis* |Die Bestellung ist weiterhin verschwunden.|
 
-** Root Testfälle
+** Root
 Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Root-Berechtigungen benötigt wird.
 
 
