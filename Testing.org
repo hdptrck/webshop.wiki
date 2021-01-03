@@ -376,7 +376,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
 | *Handlung* |Es wird im shop.php der Warenkorb aufgerufen|
 | *Eingabedaten* |Klick auf den Warenkorb|
-| *Erwartetes Ergebnis* |Es wird der Warenkorb angezeigt. Ausserdem ist der Button "BESTELLUNG ABSCHICKEN" deaktiviert.|
+| *Erwartetes Ergebnis* |Es wird der Warenkorb angezeigt. Ausserdem ist der Button "BESTELLUNG ABSENDEN" deaktiviert.|
 
 
 | *ID* |D-26|
@@ -408,7 +408,7 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
 | *Handlung* |Es werden alle Produkte aus dem Warenkorb gelöscht.|
 | *Eingabedaten* |Klick auf Löschen aller Produkte|
-| *Erwartetes Ergebnis* |Der Button "BESTELLUNG ABSCHICKEN" wird deaktiviert.|
+| *Erwartetes Ergebnis* |Der Button "BESTELLUNG ABSENDEN" wird deaktiviert.|
 
 
 | *ID* |D-30|
@@ -422,16 +422,16 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *ID* |D-31|
 | *Bezeichnung* |Unvollständige Eingabe von Daten auf der shoppingCart.php|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
-| *Handlung* |Auf der Seite shoppingCart.php werden unvollständige Daten (ausser Bereitstellungsort) eingetragen, dennoch wird auf "BESTELLUNG ABSCHICKEN" geklickt|
-| *Eingabedaten* |Unvollständiges Ausfüllen der Daten, Klick auf "BESTELLUNG ABSCHICKEN"|
+| *Handlung* |Auf der Seite shoppingCart.php werden unvollständige Daten (ausser Bereitstellungsort) eingetragen, dennoch wird auf "BESTELLUNG ABSENDEN" geklickt|
+| *Eingabedaten* |Unvollständiges Ausfüllen der Daten, Klick auf "BESTELLUNG ABSENDEN"|
 | *Erwartetes Ergebnis* |Die Seite wird nicht neu geladen, es wird jeweils beim obersten unvollständigen Feld ein Hinweis angezeigt, dass dieses Feld benötigt wird.|
 
 
 | *ID* |D-32|
 | *Bezeichnung* |Nicht-Auswählen des Bereitstellungortes von Daten auf der shoppingCart.php|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
-| *Handlung* |Auf der Seite shoppingCart.php werden alle Daten vollständig (ausser Bereitstellungsort) eingetragen. Der Bereitstellungsort wird nicht ausgewählt, dennoch wird auf "BESTELLUNG ABSCHICKEN" geklickt|
-| *Eingabedaten* |Ausfüllen aller Daten (ausser Bereitstellungsort), Klick auf "BESTELLUNG ABSCHICKEN"|
+| *Handlung* |Auf der Seite shoppingCart.php werden alle Daten vollständig (ausser Bereitstellungsort) eingetragen. Der Bereitstellungsort wird nicht ausgewählt, dennoch wird auf "BESTELLUNG ABSENDEN" geklickt|
+| *Eingabedaten* |Ausfüllen aller Daten (ausser Bereitstellungsort), Klick auf "BESTELLUNG ABSENDEN"|
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass dieser Bereitstellungsort nicht verfügbar sei.|
 
 
@@ -446,8 +446,8 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *ID* |D-34|
 | *Bezeichnung* |Eingabe von korrekten Daten auf der shoppingCart.php|
 | *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
-| *Handlung* |Auf der Seite shoppingCart.php werden alle Daten vollständig und korrekt eingetragen. Anschliessend wird auf "BESTELLUNG ABSCHICKEN" geklickt.|
-| *Eingabedaten* |Daten in allen Feldern. Anschliessend Klick auf "BESTELLUNG ABSCHICKEN"|
+| *Handlung* |Auf der Seite shoppingCart.php werden alle Daten vollständig und korrekt eingetragen. Anschliessend wird auf "BESTELLUNG ABSENDEN" geklickt.|
+| *Eingabedaten* |Daten in allen Feldern. Anschliessend Klick auf "BESTELLUNG ABSENDEN"|
 | *Erwartetes Ergebnis* |Man wird auf die shop.php weitergeleitet, welche eine Nachricht ausgibt, dass der Vorgang erfolgreich war.|
 
 
