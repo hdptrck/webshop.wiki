@@ -626,3 +626,628 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Roo
 | *Erwartetes Ergebnis* |Es wird ein Hinweis angezeigt, dass die Anpassung erfolgreich war.|
 
 * Testergebnisse
+** Basis
+Nachfolgend werden alle Testfälle beschrieben, für die kein Account benötigt wird.
+
+| *ID* |B-01|
+| *Bezeichnung* |Test der Installation|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-02|
+| *Bezeichnung* |Test der index.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-03|
+| *Bezeichnung* |Keine Eingabe von Anmeldeinformationen auf der login.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-04|
+| *Bezeichnung* |Eingabe von ungültiger E-Mail-Adresse auf der login.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-05|
+| *Bezeichnung* |Eingabe von gültiger E-Mail-Adresse ohne Passwort im Loginfenster auf der login.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-06|
+| *Bezeichnung* |Eingabe von erfundenen Anmeldeinformationen auf der login.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-07|
+| *Bezeichnung* |Test der Links auf der login.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-08|
+| *Bezeichnung* |Keine Eingabe einer E-Mail-Adresse auf der forgotPassword.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-09|
+| *Bezeichnung* |Eingabe von ungültiger E-Mail-Adresse auf der forgotPassword.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-10|
+| *Bezeichnung* |Eingabe von erfundener E-Mail-Adresse auf der forgotPassword.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-11|
+| *Bezeichnung* |Unvollständige Eingabe von Daten auf der register.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-12|
+| *Bezeichnung* |Eingabe von ungültiger E-Mail-Adresse auf der register.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-13|
+| *Bezeichnung* |Eingabe von unzulässigen Passwort auf der register.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-14|
+| *Bezeichnung* |Eingabe von falschem Wiederholungs-Passwort auf der register.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-15|
+| *Bezeichnung* |Eingabe von korrekten Daten auf der register.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-16|
+| *Bezeichnung* |Test der Links auf der register.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-17|
+| *Bezeichnung* |Aufruf der Seite resetPassword.php ohne Parameter "token"|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-18|
+| *Bezeichnung* |Aufruf der Seite resetPassword.php mit ungültigem Parameter-Wert "token"|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |B-19|
+| *Bezeichnung* |Unberechtigte Seiten können nicht geladen werden|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+** Benutzer
+Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Default-Berechtigungen benötigt wird.
+
+| *ID* |D-01|
+| *Bezeichnung* |Einloggen mit falschem Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-02|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und abgewähltem Remember Me|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-03|
+| *Bezeichnung* |Einloggen mit gültigem Passwort und angewähltem Remember Me|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-04|
+| *Bezeichnung* |Testen des Passwort-Reset-Mailversand|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-05|
+| *Bezeichnung* |Testen des Passwort-Reset-Link|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-06|
+| *Bezeichnung* |Testen des abgelaufenen Passwort-Reset-Link|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-07|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit unvollständiger Eingabe|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-08|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit ungültigem Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-09|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit falschem Wiederholungs-Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-10|
+| *Bezeichnung* |Testen der Passwort-Reset-Funktion mit vollständigen korrekten Angaben|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-11|
+| *Bezeichnung* |Einloggen mit zurückgesetzten Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-12|
+| *Bezeichnung* |Registration mit bekannter E-Mail-Adresse|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-13|
+| *Bezeichnung* |Angewähltes Remember Me|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-14|
+| *Bezeichnung* |Logout mit ehemaligem Remember Me|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-15|
+| *Bezeichnung* |Berechtigte Seiten mit Default-Berechtigungen laden|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-16|
+| *Bezeichnung* |Unberechtigte Seiten mit Default-Berechtigungen laden|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-17|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit unvollständiger Eingabe|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-17|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit ungültigem alten Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-18|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit ungültigem neuen Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-19|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit falschem Wiederholungs-Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-20|
+| *Bezeichnung* |Testen der Passwort-Ändern-Funktion mit vollständigen korrekten Angaben|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-21|
+| *Bezeichnung* |Einloggen mit geändertem Passwort|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-22|
+| *Bezeichnung* |Auswählen eines Produkts|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-23|
+| *Bezeichnung* |Aufruf der Seite detail.php ohne Parameter "id"|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-24|
+| *Bezeichnung* |Aufruf der Seite detail.php mit ungültigem Parameter-Wert "id"|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-25|
+| *Bezeichnung* |Aufrufen des Warenkorbs ohne Inhalt|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-26|
+| *Bezeichnung* |Hinzufügen eines Produkts zum Warenkorb|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-27|
+| *Bezeichnung* |Aufrufen des Warenkorbs mit Inhalt|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-28|
+| *Bezeichnung* |Ändern von Daten im Warenkorb|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-29|
+| *Bezeichnung* |Löschen aller Produkte im Warenkorb|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-30|
+| *Bezeichnung* |Neu Laden nach dem Löschen aller Produkte im Warenkorb|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-31|
+| *Bezeichnung* |Unvollständige Eingabe von Daten auf der shoppingCart.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-32|
+| *Bezeichnung* |Nicht-Auswählen des Bereitstellungortes von Daten auf der shoppingCart.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-33|
+| *Bezeichnung* |Auswählen ungültiger Zeiten im Warenkorb|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-34|
+| *Bezeichnung* |Eingabe von korrekten Daten auf der shoppingCart.php|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |D-35|
+| *Bezeichnung* |Aufrufen des Warenkorbs nach Abschicken|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+** Materialverwalter
+Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Materialverwalter-Berechtigungen benötigt wird.
+
+
+| *ID* |M-01|
+| *Bezeichnung* |Testen der Default-Testfälle|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-02|
+| *Bezeichnung* |Berechtigte Seiten können mit Materialverwalter-Berechtigungen geladen werden|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-03|
+| *Bezeichnung* |Unberechtigte Seiten können mit Materialverwalter-Berechtigungen nicht geladen werden|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-04|
+| *Bezeichnung* |Hinzufügen eines Produkts mit unvollständigen Angaben|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-05|
+| *Bezeichnung* |Hinzufügen eines Produkts ohne Bild/Beschreibung|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-06|
+| *Bezeichnung* |Hinzufügen eines Produkts mit Bild/Beschreibung|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-07|
+| *Bezeichnung* |Überprüfen der hinzugefügten Produkte|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-08|
+| *Bezeichnung* |Bearbeiten eines Produkts|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-09|
+| *Bezeichnung* |Überprüfen des geänderten Produkts|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-10|
+| *Bezeichnung* |Löschen eines Produkts|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-11|
+| *Bezeichnung* |Abbrechen des Löschen eines Produkts|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-12|
+| *Bezeichnung* |Bestätigen des Löschen eines Produkts|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-12|
+| *Bezeichnung* |Anzeigen der Bestellungen|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-13|
+| *Bezeichnung* |Anzeigen der Bestellungsdetails|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-14|
+| *Bezeichnung* |Bereitstellen einer Bestellung|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-15|
+| *Bezeichnung* |Überprüfen der bereitgestellten Bestellung|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-16|
+| *Bezeichnung* |Zurücknehmen einer Bestellung|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |M-17|
+| *Bezeichnung* |Überprüfen der zurückgenommenen Bestellung|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+** Root
+Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Root-Berechtigungen benötigt wird.
+
+
+| *ID* |R-01|
+| *Bezeichnung* |Testen der MAterialverwalter-Testfälle|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |R-02|
+| *Bezeichnung* |Berechtigte Seite kann mit Root-Berechtigungen geladen werden|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |R-03|
+| *Bezeichnung* |Ändern einer Rolle eines Benutzers|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
+
+
+| *ID* |R-04|
+| *Bezeichnung* |Ändern eines Zustandes eines Benutzers|
+| *Erfolg* |Ja|
+| *Bemerkung* ||
+| *Datum* |03.01.2020|
+| *Test durchgeführt von* |Patrick Heid|
