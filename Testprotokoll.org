@@ -339,4 +339,68 @@ Nachfolgend werden alle Testfälle beschrieben, für die ein Account mit den Def
 | *Eingabedaten* |Klick auf Artikel|
 | *Erwartetes Ergebnis* |Es wird die Seite detail.php geladen welche die Details des ausgewählten Artikels anzeigt|
 
+
+| *ID* |D-23|
+| *Bezeichnung* |Aufruf der Seite detail.php ohne Parameter "id"|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
+| *Handlung* |Es wird die Seite detail.php ohne den Parameter "id" aufgerufen|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Man wird auf die Seite 404.html weitergeleitet|
+
+
+| *ID* |D-24|
+| *Bezeichnung* |Aufruf der Seite detail.php mit ungültigem Parameter-Wert "id"|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
+| *Handlung* |Es wird die Seite detail.php mit ungültigem Parameter-Werten "id" (bspw. /detail.php?id=xyz) aufgerufen|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Man wird auf die Seite 404.html weitergeleitet|
+
+
+| *ID* |D-25|
+| *Bezeichnung* |Aufrufen des Warenkorbs ohne Inhalt|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03|
+| *Handlung* |Es wird im shop.php der Warenkorb aufgerufen|
+| *Eingabedaten* |Klick auf den Warenkorb|
+| *Erwartetes Ergebnis* |Es wird der Warenkorb angezeigt. Ausserdem ist der Button "BESTELLUNG ABSCHICKEN" deaktiviert|
+
+
+| *ID* |D-26|
+| *Bezeichnung* |Hinzufügen eines Produkts zum Warenkorb|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-22|
+| *Handlung* |Auf der aufgegangenen Seite detail.php wird die Anzahl verändert und das Produkt mit einem Klick auf "ZUR BESTELLUNG HINZUFÜGEN" zum Warenkorb hinzugefügt.|
+| *Eingabedaten* |Ändern der Anzahl und Klick auf "ZUR BESTELLUNG HINZUFÜGEN"|
+| *Erwartetes Ergebnis* |Es wird eine Meldung angezeigt, dass das Produkt zum Warenkorb hinzugefügt wurde und beim Warenkorb-Symbol wird eine "1" angezeigt|
+
+
+| *ID* |D-27|
+| *Bezeichnung* |Aufrufen des Warenkorbs mit Inhalt|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-02 und/oder D-03 sowie D-26|
+| *Handlung* |Es wird im shop.php der Warenkorb aufgerufen|
+| *Eingabedaten* |Klick auf den Warenkorb|
+| *Erwartetes Ergebnis* |Es wird der Warenkorb inklusive Inhalt angezeigt.|
+
+
+| *ID* |D-28|
+| *Bezeichnung* |Ändern von Daten im Warenkorb|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
+| *Handlung* |Im Warenkorb werden beliebige Eingabedaten verändert. Anschliessend wird die Seite neu aufgerufen.|
+| *Eingabedaten* |Ändern von Daten|
+| *Erwartetes Ergebnis* |Auch nach dem neu Laden sind die (geänderten) Daten noch präsent|
+
+
+| *ID* |D-29|
+| *Bezeichnung* |Löschen aller Produkte im Warenkorb|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-27|
+| *Handlung* |Es werden alle Produkte aus dem Warenkorb gelöscht.|
+| *Eingabedaten* |Klick auf Löschen aller Produkte|
+| *Erwartetes Ergebnis* |Der Button "BESTELLUNG ABSCHICKEN" wird deaktiviert.|
+
+
+| *ID* |D-30|
+| *Bezeichnung* |Neu Laden nach dem Löschen aller Produkte im Warenkorb|
+| *Vorbedingungen* |Erfolgreich abgeschlossener Test D-29|
+| *Handlung* |Die Warenkorb-Seite wird neu geladen|
+| *Eingabedaten* |Keine|
+| *Erwartetes Ergebnis* |Die Ansicht des Warenkorbs verändert sich nicht.|
+
 * Testergebnisse
